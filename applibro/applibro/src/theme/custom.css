@@ -1,0 +1,204 @@
+/* Estilos personalizados para la aplicación - Modo Oscuro */
+
+/* Fondo general de la aplicación */
+ion-content {
+  --background: #121212;
+}
+
+/* Mejoras en los elementos de entrada */
+ion-input {
+  --background: #1e1e1e;
+  --border-radius: 12px;
+  --box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  --color: #ffffff !important;
+  --placeholder-color: #888 !important;
+  margin-bottom: 12px;
+  border: 1px solid #333;
+}
+
+ion-input input {
+  color: #ffffff !important;
+}
+
+ion-input input::placeholder {
+  color: #888 !important;
+}
+
+/* Estilo para botones principales */
+.primary-button {
+  --border-radius: 12px;
+  --background: linear-gradient(45deg, #4f46e5, #7c3aed);
+  --background-activated: #4338ca;
+  --color: white;
+  font-weight: 600;
+  --box-shadow: 0 4px 12px rgba(79, 70, 229, 0.4);
+}
+
+/* Estilo para botones secundarios */
+.secondary-button {
+  --border-radius: 12px;
+  --background: linear-gradient(45deg, #059669, #0d9488);
+  --background-activated: #047857;
+  --color: white;
+  font-weight: 600;
+  --box-shadow: 0 4px 12px rgba(5, 150, 105, 0.4);
+}
+
+/* Mejoras en las tarjetas de libros */
+.book-card {
+  --background: #1e1e1e;
+  --border-radius: 12px;
+  --box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  margin-bottom: 12px;
+  --padding-start: 16px;
+  --padding-end: 16px;
+  border: 1px solid #333;
+  transition: all 0.3s ease;
+  --color: #ffffff;
+}
+
+.book-card:hover {
+  --box-shadow: 0 4px 16px rgba(0,0,0,0.6);
+  transform: translateY(-1px);
+  --background: #252525;
+}
+
+/* Estilo para imágenes de libros */
+.book-image {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  object-fit: cover;
+}
+
+/* Estilo para el estado de carga */
+.loading-container {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.loading-text {
+  margin-top: 12px;
+  color: #ccc;
+  font-size: 14px;
+}
+
+/* Estilo para mensajes de error */
+.error-message {
+  background: linear-gradient(135deg, #7f1d1d, #991b1b);
+  border: 1px solid #dc2626;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px 0;
+  color: #fecaca;
+  font-size: 14px;
+}
+
+/* Estilo para el estado vacío */
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #888;
+}
+
+.empty-state-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+  opacity: 0.6;
+}
+
+.empty-state-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.empty-state-text {
+  font-size: 14px;
+  line-height: 1.5;
+  opacity: 0.8;
+  color: #ccc;
+}
+
+/* Mejoras en la barra de navegación */
+ion-tab-bar {
+  --background: #1e1e1e;
+  --border: 1px solid #333;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+ion-tab-button {
+  --color: #888;
+  --color-selected: #4f46e5;
+  font-weight: 500;
+}
+
+/* Estilo para los headers */
+ion-toolbar {
+  --background: linear-gradient(135deg, #1e1e1e, #2d2d2d);
+  --color: white;
+  border-bottom: 1px solid #333;
+}
+
+ion-title {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Animaciones suaves */
+* {
+  transition: all 0.2s ease;
+}
+
+/* Estilos específicos para modo oscuro */
+ion-item {
+  --color: #ffffff;
+}
+
+ion-label h2 {
+  color: #ffffff !important;
+}
+
+ion-label p {
+  color: #ccc !important;
+}
+
+/* Contenedores de información en detalles */
+.info-container {
+  background: #1e1e1e !important;
+  border: 1px solid #333 !important;
+  color: #ffffff !important;
+}
+
+.info-container h3 {
+  color: #ffffff !important;
+}
+
+.info-container div {
+  color: #ccc !important;
+}
+
+.info-container strong {
+  color: #888 !important;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .book-image {
+    width: 50px !important;
+    height: 75px !important;
+  }
+  
+  ion-title {
+    font-size: 16px;
+  }
+}
+
+/* Toast personalizado para modo oscuro */
+ion-toast {
+  --background: #059669;
+  --color: white;
+  --border-radius: 12px;
+  font-weight: 500;
+}
